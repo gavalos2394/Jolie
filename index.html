@@ -212,6 +212,11 @@
   .price-variants{display:flex;flex-direction:column;gap:5px;text-align:right;flex:none}
   .price-variants div{font-size:.88rem;color:var(--slate);white-space:nowrap}
   .price-variants div b{color:var(--blue-700);font-weight:600}
+  .policies{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px 36px 32px}
+  .policies h3{font-size:1.6rem;margin-bottom:20px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+  .policy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .policy-grid h4{font-size:1.1rem;margin-bottom:.4rem}
+  .policy-grid p{color:var(--slate);font-size:.9rem}
   .price-note{background:var(--blue-50);border:1px solid var(--blue-200);border-radius:14px;padding:16px 22px;color:var(--blue-900);font-size:.86rem;text-align:center}
   .wax-table{width:100%;border-collapse:collapse;font-size:.92rem}
   .wax-table th{text-align:left;font-family:var(--sans);font-weight:600;color:var(--blue-700);text-transform:uppercase;letter-spacing:.06em;font-size:.7rem;padding:0 8px 12px}
@@ -308,7 +313,9 @@
     #servicesCatGrid{grid-template-columns:1fr}
     .hero-stats{gap:1.6rem}
     .cta-band{padding:50px 24px}
-    .price-cat{padding:26px 22px}
+    .price-cat,.policies{padding:26px 22px}
+    .policy-grid{grid-template-columns:1fr;gap:20px}
+    .price-variants div{white-space:normal}
     .price-row{flex-direction:column;gap:6px}
     .pprice,.price-variants{text-align:left}
   }
@@ -577,7 +584,7 @@
     <div class="wrap">
       <div class="cta-band">
         <h2>Come and meet us</h2>
-        <p>Book a relaxed, no-obligation consultation and see why our clients keep coming back.</p>
+        <p>Book a relaxed consultation and see why our clients keep coming back.</p>
         <a href="#contact" data-link class="btn btn-light">Book a Consultation</a>
       </div>
     </div>
@@ -611,11 +618,11 @@
         </article>
         <article class="svc">
           <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=700&q=80" alt="Relaxing facial skincare treatment at the clinic" />
-          <div class="svc-body"><span class="svc-tag">Skin</span><h3>Facials &amp; Skin Care</h3><p>Bespoke medical-grade facials, PicoSure laser facials and add-ons for an instant, healthy glow.</p><div class="svc-price">From HK$1,000<small>per session</small></div><a href="#listings" data-link class="more svc-cat-link" data-cat="facials">View pricing →</a></div>
+          <div class="svc-body"><span class="svc-tag">Skin</span><h3>Facials &amp; Skin Care</h3><p>Bespoke medical-grade facials, PicoSure laser facials, Dermapen and add-ons for an instant, healthy glow.</p><div class="svc-price">From HK$1,000<small>per session</small></div><a href="#listings" data-link class="more svc-cat-link" data-cat="facials">View pricing →</a></div>
         </article>
         <article class="svc">
           <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=700&q=80" alt="Radiofrequency and microneedling device treatment" />
-          <div class="svc-body"><span class="svc-tag">Devices</span><h3>Radiofrequency &amp; Tightening</h3><p>Oligio, Exilis, Dermapen and Morpheus8 for firmer, tighter, more even-textured skin.</p><div class="svc-price">From HK$800<small>per session</small></div><a href="#listings" data-link class="more svc-cat-link" data-cat="rf">View pricing →</a></div>
+          <div class="svc-body"><span class="svc-tag">Devices</span><h3>Radiofrequency &amp; Tightening</h3><p>Oligio, Exilis and Morpheus8 for firmer, tighter, more even-textured skin.</p><div class="svc-price">From HK$800<small>per session</small></div><a href="#listings" data-link class="more svc-cat-link" data-cat="rf">View pricing →</a></div>
         </article>
         <article class="svc">
           <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&w=700&q=80" alt="Laser skin rejuvenation treatment" />
@@ -723,7 +730,7 @@
           <div class="price-cat-head"><h3>Skin Boosters</h3><p>Bio-remodelling injectables that hydrate, firm and improve overall skin quality.</p></div>
           <div class="price-table">
             <div class="price-row"><span class="pname">Belotero Revive</span><span class="pprice">HK$3,500<small>per 2ml</small></span></div>
-            <div class="price-row"><span class="pname">Rejuran Healer (Black)</span><span class="price-variants"><div>By Injection — <b>HK$3,500</b>/ml</div><div>By Dermapen — <b>HK$3,000</b>/ml</div></span></div>
+            <div class="price-row"><span class="pname">Rejuran Healer (Black)</span><span class="price-variants"><div>By Injection — <b>HK$3,500</b>/2ml</div><div>By Rejumate — <b>HK$3,500</b>/2ml</div><div>By Dermapen — <b>HK$3,000</b>/2ml</div></span></div>
             <div class="price-row"><span class="pname">Rejuran S (Blue)</span><span class="price-variants"><div>By Injection — <b>HK$3,500</b>/ml</div><div>By Dermapen — <b>HK$3,000</b>/ml</div></span></div>
             <div class="price-row"><span class="pname">Rejuran I (White)</span><span class="price-variants"><div>By Injection — <b>HK$3,500</b>/ml</div><div>By Dermapen — <b>HK$3,000</b>/ml</div></span></div>
             <div class="price-row"><span class="pname">Profhilo</span><span class="pprice">HK$4,000<small>per 2ml</small></span></div>
@@ -733,10 +740,12 @@
         </section>
 
         <section class="price-cat" id="cat-facials" data-cat="facials">
-          <div class="price-cat-head"><h3>Facials &amp; Skin Care</h3><p>Medical-grade facials by our estheticians, plus targeted add-ons.</p></div>
+          <div class="price-cat-head"><h3>Facials &amp; Skin Care</h3><p>Medical-grade facials and Dermapen by our estheticians, plus targeted add-ons.</p></div>
           <div class="price-table">
             <div class="price-row"><span class="pname">Deep Cleansing Facial</span><span class="pprice">HK$1,000<small>per session</small></span></div>
             <div class="price-row"><span class="pname">Dr Jolie PicoSure Laser Facial</span><span class="pprice">HK$3,500<small>per session</small></span></div>
+            <div class="price-row"><span class="pname">Dermapen</span><span class="price-variants"><div>HA / Vitamin C — <b>HK$2,800</b></div><div>Exosomes — <b>HK$3,200</b></div><div>Five Sessions (HA / Vitamin C / Exosomes) — <b>HK$15,000</b></div></span></div>
+            <div class="price-row"><span class="pname">Skin Botox (Dermapen)<span class="addon-tag">Add-on</span></span><span class="pprice">HK$2,500</span></div>
             <div class="price-row"><span class="pname">Dermalogica Pro Pen (Lips)<span class="addon-tag">Add-on</span></span><span class="pprice">HK$500</span></div>
             <div class="price-row"><span class="pname">Dermalogica Pro Pen (Eye)<span class="addon-tag">Add-on</span></span><span class="pprice">HK$500</span></div>
             <div class="price-row"><span class="pname">Chemical Peel<span class="addon-tag">Add-on</span></span><span class="pprice">HK$300<small>per session</small></span></div>
@@ -745,14 +754,12 @@
         </section>
 
         <section class="price-cat" id="cat-rf" data-cat="rf">
-          <div class="price-cat-head"><h3>Radiofrequency &amp; Skin Tightening</h3><p>Device-led tightening and microneedling — Oligio, Exilis, Dermapen and Morpheus8.</p></div>
+          <div class="price-cat-head"><h3>Radiofrequency &amp; Skin Tightening</h3><p>Device-led tightening and microneedling — Oligio, Exilis and Morpheus8.</p></div>
           <div class="price-table">
             <div class="price-row"><span class="pname">Oligio (Lower Face)</span><span class="pprice">HK$5,000<small>per session</small></span></div>
             <div class="price-row"><span class="pname">Oligio (Whole Face)</span><span class="pprice">HK$10,000<small>per session</small></span></div>
             <div class="price-row"><span class="pname">Exilis Ultra 360 (Face)</span><span class="price-variants"><div>Trial Session — <b>HK$800</b></div><div>Single Session — <b>HK$1,500</b></div><div>Three Sessions — <b>HK$4,000</b></div></span></div>
             <div class="price-row"><span class="pname">Exilis Ultra 360 (Body)</span><span class="pprice">HK$1,500<small>single session</small></span></div>
-            <div class="price-row"><span class="pname">Dermapen</span><span class="price-variants"><div>HA / Vitamin C — <b>HK$2,800</b></div><div>Exosomes — <b>HK$3,200</b></div><div>Exosomes (5 Sessions) — <b>HK$15,000</b></div></span></div>
-            <div class="price-row"><span class="pname">Skin Botox (Dermapen)<span class="addon-tag">Add-on</span></span><span class="pprice">HK$2,500</span></div>
             <div class="price-row"><span class="pname">Morpheus8</span><span class="price-variants"><div>Face or Neck — <b>HK$5,000</b></div><div>Face + Neck — <b>HK$7,000</b></div><div>Abdomen — <b>HK$6,000</b></div></span></div>
           </div>
         </section>
@@ -806,6 +813,15 @@
         </section>
 
       </div>
+
+      <section class="policies" id="policies" aria-labelledby="policies-h">
+        <h3 id="policies-h">Booking &amp; Treatment Policies</h3>
+        <div class="policy-grid">
+          <div><h4>Consultation Fee</h4><p>A consultation fee applies to all initial appointments. It can be redeemed against injectable treatments for one year from your consultation date, and is non-transferable.</p></div>
+          <div><h4>Minimum Spend</h4><p>A minimum spend of HK$1,000 applies per visit, so we can give each appointment the time and care it deserves.</p></div>
+          <div><h4>Top-Up Treatments</h4><p>Units are recommended after a clinical assessment, and results vary with factors such as muscle strength and structure. Any additional units needed after treatment are charged by the quantity used.</p></div>
+        </div>
+      </section>
 
       <p class="price-note" style="margin-top:22px">All prices are listed in Hong Kong Dollars (HK$). Final pricing is confirmed with your doctor at consultation, based on treatment area, product quantity and your individual plan.</p>
     </div>
@@ -1139,7 +1155,7 @@
     "Premium Standards": "高端標準",
     "Only regulated, clinically proven products and the latest devices, in an immaculate, calming environment.": "只採用受規管、經臨床驗證的產品與最新儀器，置身一塵不染而寧靜的環境。",
     "Come and meet us": "歡迎親臨瞭解",
-    "Book a relaxed, no-obligation consultation and see why our clients keep coming back.": "預約一次輕鬆、無附帶條件的諮詢，親身瞭解客人一再回訪的原因。",
+    "Book a relaxed consultation and see why our clients keep coming back.": "預約一次輕鬆的諮詢，親身瞭解客人一再回訪的原因。",
 
     /* ---------- Services page: treatment cards ---------- */
     "Our aesthetic services": "我們的醫學美容服務",
@@ -1151,10 +1167,10 @@
     "Profhilo, Rejuran and Belotero injectables that hydrate, firm and revive skin quality from within.": "Profhilo、Rejuran 與 Belotero 注射療程，由內而外補溼、緊緻，改善膚質。",
     "Skin": "肌膚護理",
     "Facials & Skin Care": "面部護理與肌膚保養",
-    "Bespoke medical-grade facials, PicoSure laser facials and add-ons for an instant, healthy glow.": "度身訂造的醫療級面部護理、PicoSure 激光面部療程及加購項目，即時呈現健康光采。",
+    "Bespoke medical-grade facials, PicoSure laser facials, Dermapen and add-ons for an instant, healthy glow.": "度身訂造的醫療級面部護理、PicoSure 激光面部療程、Dermapen 微針及加購項目，即時呈現健康光采。",
     "Devices": "儀器療程",
     "Radiofrequency & Tightening": "射頻與緊緻",
-    "Oligio, Exilis, Dermapen and Morpheus8 for firmer, tighter, more even-textured skin.": "Oligio、Exilis、Dermapen 與 Morpheus8，令肌膚更緊緻結實、質感更均勻。",
+    "Oligio, Exilis and Morpheus8 for firmer, tighter, more even-textured skin.": "Oligio、Exilis 與 Morpheus8，令肌膚更緊緻結實、質感更均勻。",
     "Laser & Light": "激光與光學",
     "Laser Treatments": "激光療程",
     "Helios, CO2, PicoSure Pro and IPL (M22) laser therapy for pigmentation, texture and resurfacing.": "Helios、CO2、PicoSure Pro 與 IPL (M22) 激光療法，改善色斑、膚質並作皮膚重塑。",
@@ -1213,9 +1229,9 @@
     "Botox and Xeomin, priced per unit and dosed to your treatment area during consultation.": "Botox 與 Xeomin 按單位收費，劑量於諮詢時按治療部位決定。",
     "Premium hyaluronic acid fillers for volume, contour and definition.": "高端透明質酸填充劑，用於增加豐盈度、修飾輪廓與勾勒線條。",
     "Bio-remodelling injectables that hydrate, firm and improve overall skin quality.": "生物重塑注射療程，補溼、緊緻並全面改善膚質。",
-    "Medical-grade facials by our estheticians, plus targeted add-ons.": "由美容師施行的醫療級面部護理，另設針對性加購項目。",
+    "Medical-grade facials and Dermapen by our estheticians, plus targeted add-ons.": "由美容師施行的醫療級面部護理及 Dermapen 微針，另設針對性加購項目。",
     "Radiofrequency & Skin Tightening": "射頻與肌膚緊緻",
-    "Device-led tightening and microneedling — Oligio, Exilis, Dermapen and Morpheus8.": "以儀器為主的緊緻與微針療程 —— Oligio、Exilis、Dermapen 及 Morpheus8。",
+    "Device-led tightening and microneedling — Oligio, Exilis and Morpheus8.": "以儀器為主的緊緻與微針療程 —— Oligio、Exilis 及 Morpheus8。",
     "Advanced laser and light therapy for pigmentation, resurfacing and tightening.": "進階激光與光學療法，針對色斑、皮膚重塑與緊緻。",
     "Full-body waxing for women and men, from brows and lip to legs, back and bikini.": "男女全身脫毛服務，由眉部、唇上至腿部、背部及比堅尼線。",
     "Threads, Sculptra, Ultherapy and more, for lifting, volume and finishing touches.": "埋線、Sculptra、Ultherapy 等療程，用於提升、豐盈與細節修飾。",
@@ -1255,6 +1271,15 @@
     "incl. three top-ups": "包含三次補做",
     "+HK$30 per line": "每條線 +HK$30",
     "/ml": "/毫升",
+    "By Rejumate —": "Rejumate 方式 —",
+    "/2ml": "/2 毫升",
+    "Booking & Treatment Policies": "預約及療程須知",
+    "Consultation Fee": "諮詢費",
+    "A consultation fee applies to all initial appointments. It can be redeemed against injectable treatments for one year from your consultation date, and is non-transferable.": "所有首次預約均須繳付諮詢費。費用可於諮詢日起計一年內用於抵扣注射療程，逾期作廢，且不可轉讓。",
+    "Minimum Spend": "最低消費",
+    "A minimum spend of HK$1,000 applies per visit, so we can give each appointment the time and care it deserves.": "每次到訪設最低消費 HK$1,000，讓我們能為每個預約投入應有的時間與關顧。",
+    "Top-Up Treatments": "補做療程",
+    "Units are recommended after a clinical assessment, and results vary with factors such as muscle strength and structure. Any additional units needed after treatment are charged by the quantity used.": "我們會在臨床評估後建議所需單位，效果因肌肉力量及結構等因素而異。療程後如需額外單位，將按實際用量收費。",
     "By Injection —": "注射方式 —",
     "By Dermapen —": "Dermapen 方式 —",
     "Trial Session —": "體驗療程 —",
@@ -1263,7 +1288,7 @@
     "Five Sessions —": "五次療程 —",
     "HA / Vitamin C —": "透明質酸 / 維他命 C —",
     "Exosomes —": "外泌體 —",
-    "Exosomes (5 Sessions) —": "外泌體（5 次療程）—",
+    "Five Sessions (HA / Vitamin C / Exosomes) —": "五次療程（透明質酸 / 維他命 C / 外泌體）—",
     "Face or Neck —": "面部或頸部 —",
     "Face + Neck —": "面部 + 頸部 —",
     "Abdomen —": "腹部 —",
@@ -1431,7 +1456,7 @@
     "Premium Standards": "Estándares de excelencia",
     "Only regulated, clinically proven products and the latest devices, in an immaculate, calming environment.": "Solo productos regulados y clínicamente probados y los equipos más modernos, en un entorno impecable y relajante.",
     "Come and meet us": "Venga a conocernos",
-    "Book a relaxed, no-obligation consultation and see why our clients keep coming back.": "Reserve una consulta tranquila y sin compromiso, y descubra por qué nuestros clientes siempre vuelven.",
+    "Book a relaxed consultation and see why our clients keep coming back.": "Reserve una consulta tranquila y descubra por qué nuestros clientes siempre vuelven.",
     "Our aesthetic services": "Nuestros servicios estéticos",
     "A complete menu of doctor-led face and skin treatments, tailored to your goals.": "Una carta completa de tratamientos faciales y de piel realizados por médicos, adaptados a sus objetivos.",
     "Botulinum Toxins": "Toxinas botulínicas",
@@ -1441,10 +1466,10 @@
     "Profhilo, Rejuran and Belotero injectables that hydrate, firm and revive skin quality from within.": "Inyectables Profhilo, Rejuran y Belotero que hidratan, reafirman y revitalizan la calidad de la piel desde el interior.",
     "Skin": "Piel",
     "Facials & Skin Care": "Faciales y cuidado de la piel",
-    "Bespoke medical-grade facials, PicoSure laser facials and add-ons for an instant, healthy glow.": "Faciales de grado médico a medida, faciales con láser PicoSure y complementos para un brillo saludable al instante.",
+    "Bespoke medical-grade facials, PicoSure laser facials, Dermapen and add-ons for an instant, healthy glow.": "Faciales de grado médico a medida, faciales con láser PicoSure, Dermapen y complementos para un brillo saludable al instante.",
     "Devices": "Aparatología",
     "Radiofrequency & Tightening": "Radiofrecuencia y reafirmación",
-    "Oligio, Exilis, Dermapen and Morpheus8 for firmer, tighter, more even-textured skin.": "Oligio, Exilis, Dermapen y Morpheus8 para una piel más firme, tensa y de textura uniforme.",
+    "Oligio, Exilis and Morpheus8 for firmer, tighter, more even-textured skin.": "Oligio, Exilis y Morpheus8 para una piel más firme, tensa y de textura uniforme.",
     "Laser & Light": "Láser y luz",
     "Laser Treatments": "Tratamientos láser",
     "Helios, CO2, PicoSure Pro and IPL (M22) laser therapy for pigmentation, texture and resurfacing.": "Terapia láser Helios, CO2, PicoSure Pro e IPL (M22) para pigmentación, textura y renovación de la piel.",
@@ -1497,9 +1522,9 @@
     "Botox and Xeomin, priced per unit and dosed to your treatment area during consultation.": "Botox y Xeomin, con precio por unidad y dosis ajustada a la zona a tratar durante la consulta.",
     "Premium hyaluronic acid fillers for volume, contour and definition.": "Rellenos de ácido hialurónico de primera calidad para volumen, contorno y definición.",
     "Bio-remodelling injectables that hydrate, firm and improve overall skin quality.": "Inyectables de biorremodelación que hidratan, reafirman y mejoran la calidad general de la piel.",
-    "Medical-grade facials by our estheticians, plus targeted add-ons.": "Faciales de grado médico realizados por nuestras esteticistas, con complementos específicos.",
+    "Medical-grade facials and Dermapen by our estheticians, plus targeted add-ons.": "Faciales de grado médico y Dermapen realizados por nuestras esteticistas, con complementos específicos.",
     "Radiofrequency & Skin Tightening": "Radiofrecuencia y reafirmación de la piel",
-    "Device-led tightening and microneedling — Oligio, Exilis, Dermapen and Morpheus8.": "Reafirmación y micropunción con aparatología: Oligio, Exilis, Dermapen y Morpheus8.",
+    "Device-led tightening and microneedling — Oligio, Exilis and Morpheus8.": "Reafirmación y micropunción con aparatología: Oligio, Exilis y Morpheus8.",
     "Advanced laser and light therapy for pigmentation, resurfacing and tightening.": "Terapia avanzada de láser y luz para pigmentación, renovación y reafirmación de la piel.",
     "Full-body waxing for women and men, from brows and lip to legs, back and bikini.": "Depilación con cera de cuerpo completo para mujeres y hombres, desde cejas y labio hasta piernas, espalda y bikini.",
     "Threads, Sculptra, Ultherapy and more, for lifting, volume and finishing touches.": "Hilos, Sculptra, Ultherapy y más, para lifting, volumen y los toques finales.",
@@ -1535,6 +1560,15 @@
     "incl. three top-ups": "incl. tres retoques",
     "+HK$30 per line": "+HK$30 por línea",
     "/ml": "/ml",
+    "By Rejumate —": "Con Rejumate —",
+    "/2ml": "/2 ml",
+    "Booking & Treatment Policies": "Política de reservas y tratamientos",
+    "Consultation Fee": "Tarifa de consulta",
+    "A consultation fee applies to all initial appointments. It can be redeemed against injectable treatments for one year from your consultation date, and is non-transferable.": "Todas las primeras citas tienen una tarifa de consulta. Puede canjearse en tratamientos inyectables durante un año desde la fecha de la consulta y no es transferible.",
+    "Minimum Spend": "Consumo mínimo",
+    "A minimum spend of HK$1,000 applies per visit, so we can give each appointment the time and care it deserves.": "Se aplica un consumo mínimo de HK$1,000 por visita, para dedicar a cada cita el tiempo y el cuidado que merece.",
+    "Top-Up Treatments": "Retoques",
+    "Units are recommended after a clinical assessment, and results vary with factors such as muscle strength and structure. Any additional units needed after treatment are charged by the quantity used.": "Las unidades se recomiendan tras una evaluación clínica y los resultados varían según factores como la fuerza y la estructura muscular. Las unidades adicionales que se necesiten después del tratamiento se cobran según la cantidad utilizada.",
     "By Injection —": "Por inyección —",
     "By Dermapen —": "Con Dermapen —",
     "Trial Session —": "Sesión de prueba —",
@@ -1543,7 +1577,7 @@
     "Five Sessions —": "Cinco sesiones —",
     "HA / Vitamin C —": "AH / vitamina C —",
     "Exosomes —": "Exosomas —",
-    "Exosomes (5 Sessions) —": "Exosomas (5 sesiones) —",
+    "Five Sessions (HA / Vitamin C / Exosomes) —": "Cinco sesiones (AH / vitamina C / exosomas) —",
     "Face or Neck —": "Rostro o cuello —",
     "Face + Neck —": "Rostro + cuello —",
     "Abdomen —": "Abdomen —",
